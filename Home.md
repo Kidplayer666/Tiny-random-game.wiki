@@ -1,0 +1,2 @@
+Welcome to the Tiny-random-game wiki!
+This is a very basic python game made with pure Python and Guizero. Right now I have the objective to make a system that saves your score and the objective to create a Tkinter version to ensure compatibility with all python systems! You may place any feedback right here or on the Read ME
